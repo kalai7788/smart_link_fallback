@@ -1,0 +1,8 @@
+name: smart_link_fallback
+version: 0.1.0
+description: Try ordered link destinations without unreliable preflight checks and report failed attempts in Dart.
+repository: https://github.com/kalai7788/smart_link_fallback
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+dev_dependencies:
+  test: ^1.25.0
